@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--userchart node-->
-<userchart name="NAVAREA IV - in force - 20261203_1644" description="" version="1.0">
+<userchart name="NAVAREA IV - in force - 20261204_1814" description="" version="1.0">
   <!--userchart line-->
   <lines>
-    <line name="NAV IV 1166/26" description="">
+    <line name="NAV IV 1171/26" description="">
       <position>
-        <vertex id="1" latitude="52.666667" longitude="-55.916667"/>
-        <vertex id="2" latitude="51.000000" longitude="-52.000000"/>
-        <vertex id="3" latitude="51.000000" longitude="-50.000000"/>
-        <vertex id="4" latitude="52.250000" longitude="-49.500000"/>
+        <vertex id="1" latitude="52.416667" longitude="-55.916667"/>
+        <vertex id="2" latitude="51.000000" longitude="-51.500000"/>
+        <vertex id="3" latitude="50.750000" longitude="-50.000000"/>
+        <vertex id="4" latitude="51.750000" longitude="-48.500000"/>
         <vertex id="5" latitude="60.000000" longitude="-58.000000"/>
       </position>
       <attribute lineType="2"/>
       <type checkDanger="1" displayRadar="0" hasNotes="0" rangeOfNotes="1.000000"/>
     </line>
-    <line name="NAV IV 1166/26" description="">
+    <line name="NAV IV 1171/26" description="">
       <position>
         <vertex id="1" latitude="60.000000" longitude="-58.000000"/>
         <vertex id="2" latitude="60.916667" longitude="-54.666667"/>
@@ -26,18 +26,29 @@
       <attribute lineType="2"/>
       <type checkDanger="1" displayRadar="0" hasNotes="0" rangeOfNotes="1.000000"/>
     </line>
-    <line name="NAV IV 1166/26" description="">
+    <line name="NAV IV 1171/26" description="">
       <position>
-        <vertex id="1" latitude="53.783333" longitude="-56.500000"/>
-        <vertex id="2" latitude="54.750000" longitude="-56.750000"/>
-        <vertex id="3" latitude="55.750000" longitude="-59.500000"/>
-        <vertex id="4" latitude="59.000000" longitude="-62.500000"/>
-        <vertex id="5" latitude="60.000000" longitude="-64.150000"/>
+        <vertex id="1" latitude="48.916667" longitude="-68.616667"/>
+        <vertex id="2" latitude="49.150000" longitude="-67.233333"/>
+        <vertex id="3" latitude="50.000000" longitude="-65.833333"/>
+        <vertex id="4" latitude="49.983333" longitude="-61.800000"/>
+        <vertex id="5" latitude="50.183333" longitude="-60.200000"/>
       </position>
       <attribute lineType="2"/>
       <type checkDanger="1" displayRadar="0" hasNotes="0" rangeOfNotes="1.000000"/>
     </line>
-    <line name="NAV IV 1166/26" description="">
+    <line name="NAV IV 1171/26" description="">
+      <position>
+        <vertex id="1" latitude="53.783333" longitude="-56.500000"/>
+        <vertex id="2" latitude="54.750000" longitude="-56.750000"/>
+        <vertex id="3" latitude="55.750000" longitude="-59.500000"/>
+        <vertex id="4" latitude="59.233333" longitude="-62.633333"/>
+        <vertex id="5" latitude="60.233333" longitude="-64.366667"/>
+      </position>
+      <attribute lineType="2"/>
+      <type checkDanger="1" displayRadar="0" hasNotes="0" rangeOfNotes="1.000000"/>
+    </line>
+    <line name="NAV IV 1171/26" description="">
       <position>
         <vertex id="1" latitude="61.516667" longitude="-63.500000"/>
         <vertex id="2" latitude="62.000000" longitude="-61.616667"/>
@@ -45,7 +56,7 @@
       <attribute lineType="2"/>
       <type checkDanger="1" displayRadar="0" hasNotes="0" rangeOfNotes="1.000000"/>
     </line>
-    <line name="NAV IV 1166/26" description="">
+    <line name="NAV IV 1171/26" description="">
       <position>
         <vertex id="1" latitude="60.250000" longitude="-64.966667"/>
         <vertex id="2" latitude="59.016667" longitude="-67.333333"/>
@@ -60,11 +71,11 @@
       <attribute lineType="2"/>
       <type checkDanger="1" displayRadar="0" hasNotes="0" rangeOfNotes="1.000000"/>
     </line>
-    <line name="NAV IV 1166/26" description="">
+    <line name="NAV IV 1171/26" description="">
       <position>
         <vertex id="1" latitude="62.000000" longitude="-61.616667"/>
-        <vertex id="2" latitude="63.783333" longitude="-58.683333"/>
-        <vertex id="3" latitude="65.283333" longitude="-57.750000"/>
+        <vertex id="2" latitude="64.050000" longitude="-58.116667"/>
+        <vertex id="3" latitude="64.483333" longitude="-57.850000"/>
       </position>
       <attribute lineType="2"/>
       <type checkDanger="1" displayRadar="0" hasNotes="0" rangeOfNotes="1.000000"/>
@@ -89,6 +100,32 @@
   </lines>
   <!--userchart area-->
   <areas>
+    <area name="NAV IV 1172/26" description="">
+      <position>
+        <vertex id="1" latitude="37.833333" longitude="-75.483333"/>
+        <vertex id="2" latitude="37.883333" longitude="-75.416667"/>
+        <vertex id="3" latitude="37.883333" longitude="-75.383333"/>
+        <vertex id="4" latitude="37.833333" longitude="-75.100000"/>
+        <vertex id="5" latitude="37.733333" longitude="-75.083333"/>
+        <vertex id="6" latitude="37.633333" longitude="-75.166667"/>
+        <vertex id="7" latitude="37.583333" longitude="-75.283333"/>
+        <vertex id="8" latitude="37.766667" longitude="-75.500000"/>
+      </position>
+      <type checkDanger="1" displayRadar="0" hasNotes="0" notesType="0"/>
+    </area>
+    <area name="NAV IV 1172/26" description="">
+      <position>
+        <vertex id="1" latitude="37.450000" longitude="-75.016667"/>
+        <vertex id="2" latitude="37.683333" longitude="-74.883333"/>
+        <vertex id="3" latitude="37.783333" longitude="-74.633333"/>
+        <vertex id="4" latitude="37.700000" longitude="-74.416667"/>
+        <vertex id="5" latitude="37.483333" longitude="-74.416667"/>
+        <vertex id="6" latitude="37.266667" longitude="-74.583333"/>
+        <vertex id="7" latitude="37.150000" longitude="-74.816667"/>
+        <vertex id="8" latitude="37.250000" longitude="-75.000000"/>
+      </position>
+      <type checkDanger="1" displayRadar="0" hasNotes="0" notesType="0"/>
+    </area>
     <area name="NAV IV 1167/26" description="">
       <position>
         <vertex id="1" latitude="10.403833" longitude="-75.632500"/>
@@ -3293,15 +3330,6 @@
       </position>
       <type checkDanger="1" displayRadar="0" hasNotes="0" notesType="0"/>
     </area>
-    <area name="NAV IV 1073/26" description="">
-      <position>
-        <vertex id="1" latitude="6.891000" longitude="-58.175333"/>
-        <vertex id="2" latitude="6.875167" longitude="-58.153333"/>
-        <vertex id="3" latitude="6.816167" longitude="-58.196167"/>
-        <vertex id="4" latitude="6.832000" longitude="-58.218333"/>
-      </position>
-      <type checkDanger="1" displayRadar="0" hasNotes="0" notesType="0"/>
-    </area>
     <area name="NAV IV 1056/26" description="">
       <position>
         <vertex id="1" latitude="8.162167" longitude="-57.162167"/>
@@ -3409,17 +3437,6 @@
         <vertex id="3" latitude="26.887167" longitude="-94.558000"/>
         <vertex id="4" latitude="27.069500" longitude="-94.557333"/>
         <vertex id="5" latitude="27.233833" longitude="-94.368833"/>
-      </position>
-      <type checkDanger="1" displayRadar="0" hasNotes="0" notesType="0"/>
-    </area>
-    <area name="NAV IV 0822/26" description="">
-      <position>
-        <vertex id="1" latitude="7.266000" longitude="-55.760667"/>
-        <vertex id="2" latitude="7.298167" longitude="-55.753667"/>
-        <vertex id="3" latitude="7.292167" longitude="-55.682167"/>
-        <vertex id="4" latitude="7.256500" longitude="-55.504333"/>
-        <vertex id="5" latitude="7.171500" longitude="-55.661833"/>
-        <vertex id="6" latitude="7.214167" longitude="-55.718333"/>
       </position>
       <type checkDanger="1" displayRadar="0" hasNotes="0" notesType="0"/>
     </area>
@@ -3604,6 +3621,13 @@
   </areas>
   <!--userchart label-->
   <labels>
+    <label name="NAV IV 1169/26" description="NAV IV 1169/26">
+      <position>
+        <vertex id="1" latitude="36.106667" longitude="-39.023333"/>
+      </position>
+      <attribute labelStyle="2" labelText="NAV IV 1169/26"/>
+      <type checkDanger="0" displayRadar="0"/>
+    </label>
     <label name="NAV IV 1165/26" description="NAV IV 1165/26">
       <position>
         <vertex id="1" latitude="36.733333" longitude="-76.016667"/>
