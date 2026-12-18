@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--userchart node-->
-<userchart name="NAVAREA I - in force - 20261217_1357" description="" version="1.0">
+<userchart name="NAVAREA I - in force - 20261218_1440" description="" version="1.0">
   <!--userchart line-->
   <lines>
   </lines>
@@ -1836,20 +1836,6 @@
         <vertex id="1" latitude="53.646667" longitude="-3.476667"/>
       </position>
       <attribute labelStyle="2" labelText="NAV I 0262/26"/>
-      <type checkDanger="0" displayRadar="0"/>
-    </label>
-    <label name="NAV I 0061/26" description="NAV I 0061/26">
-      <position>
-        <vertex id="1" latitude="49.000000" longitude="-16.365000"/>
-      </position>
-      <attribute labelStyle="2" labelText="NAV I 0061/26"/>
-      <type checkDanger="0" displayRadar="0"/>
-    </label>
-    <label name="NAV I 0061/26" description="NAV I 0061/26">
-      <position>
-        <vertex id="1" latitude="48.938333" longitude="-16.375000"/>
-      </position>
-      <attribute labelStyle="2" labelText="NAV I 0061/26"/>
       <type checkDanger="0" displayRadar="0"/>
     </label>
   </labels>

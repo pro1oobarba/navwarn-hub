@@ -1,6 +1,6 @@
 // USER CHART SHEET exported by JRC ECDIS.
 // <<NOTE>>This strings // indicate comment column/cells. You can edit freely.
-// Navarea I - in force - 20261217_1357
+// Navarea I - in force - 20261218_1440
 // DANGER_SYMBOL,InstName
 // Comment
 // Lat,,,Lon
@@ -522,15 +522,3 @@ NAV I 0247/26 ENGLAND, EAST COAST. SMITHS KNOLL EASTWARDS. CHART
 52,47.600,N,002,26.600,E
 52,56.300,N,002,17.500,E
 END
-// CAUTION_SYMBOL,InstName
-// Comment
-// Lat,,,Lon
-CAUTION_SYMBOL,~WARNSY0,***,***
-NAV I 0061/26 PAP ODAS BUOY 49-00.00N 016-21.90W MOVED TO 48-56.
-49,00.000,N,016,21.900,W
-// CAUTION_SYMBOL,InstName
-// Comment
-// Lat,,,Lon
-CAUTION_SYMBOL,~WARNSY0,***,***
-NAV I 0061/26 PAP ODAS BUOY 49-00.00N 016-21.90W MOVED TO 48-56.
-48,56.300,N,016,22.500,W
